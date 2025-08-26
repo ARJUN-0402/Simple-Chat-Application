@@ -1,0 +1,78 @@
+Simple Chat Application (Python)
+
+A minimal client-server chat app built with Python’s socket module.
+This project demonstrates the basics of socket programming: sending and receiving messages between one server and one client.
+
+🚀 Features
+
+🖥 Server waits for a client to connect.
+
+💻 Client connects to the server and can exchange messages.
+
+🔗 Communication over localhost (127.0.0.1).
+
+⚡ Lightweight and beginner-friendly.
+
+🛠 Requirements
+
+Python 3.7+ (tested with 3.13)
+
+Works on Windows, Linux, macOS
+
+No extra libraries needed.
+
+📂 Project Structure
+simple-chat/
+│── server.py   # Server code
+│── client.py   # Client code
+│── README.md   # Documentation
+
+▶️ How to Run
+1. Start the server
+python server.py
+
+
+You’ll see:
+
+Server started, waiting for connection...
+
+2. Start the client
+python client.py
+
+
+If successful:
+
+✅ Connected to server at 127.0.0.1:5000
+
+3. Chat!
+
+Type a message on the client → it appears on the server.
+
+Type a message on the server → it appears on the client.
+
+🖼 Example
+
+Server:
+
+Client connected from ('127.0.0.1', 54321)
+Client: Hello Server!
+Server: Hi Client 👋
+
+
+Client:
+
+✅ Connected to server
+You: Hello Server!
+Server: Hi Client 👋
+
+🔮 Future Improvements
+
+Add support for multiple clients (group chat).
+
+Add usernames for personalization.
+
+GUI version using Tkinter.
+
+📜 License
+
+This project is open-source and free to use.
